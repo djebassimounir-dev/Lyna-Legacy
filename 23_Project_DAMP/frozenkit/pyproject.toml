@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frozenkit"
+version = "0.1.0"
+description = "Freeze an analysis protocol, run it once, and certify its detectability beforehand."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mounir Djebassi" }]
+dependencies = ["numpy", "pandas"]
+
+[tool.setuptools]
+packages = ["frozenkit"]

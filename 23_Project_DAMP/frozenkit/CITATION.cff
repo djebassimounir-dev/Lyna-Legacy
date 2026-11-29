@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the study it comes from."
+title: "frozenkit: freeze an analysis protocol and certify its detectability"
+version: 0.1.0
+date-released: 2026-11-26
+license: MIT
+authors:
+  - family-names: Djebassi
+    given-names: Mounir
+    orcid: "https://orcid.org/0009-0009-6871-7693"
+repository-code: "https://github.com/djebassimounir-dev/frozenkit"
+references:
+  - type: report
+    title: "A Frozen-Protocol Test of the DAMP Model of Delayed Cost-Shock Transmission to Firm Margins, with a Detectability Certificate"
+    authors:
+      - family-names: Djebassi
+        given-names: Mounir
+    doi: "10.5281/zenodo.24517423"
