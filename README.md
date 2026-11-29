@@ -178,7 +178,9 @@ This section aggregates the multi-stage historical development of the core Torsi
 - **Associated Repository Files :**
   - 📄 `A Frozen-Protocol Test of the DAMP Model.pdf`
   - 📄 `Frozen Analysis Protocol and Execution Record.pdf`
-  - 📦 `damp_replication_package.zip`
+  - 📦 `damp_replication_package.zip
+    - 📦 frozenkit_v0.1.zip (Frozen-Protocol Utility Archive)
+    - 📂 frozenkit/ (Source code, tests & CITATION.cff)`
 
 ---
 
