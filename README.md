@@ -26,6 +26,7 @@ This repository gathers the complete computational frameworks, notebook simulati
 ├── 📐 20_Project_RRVF/                  # Regularized Rotational Vector Field Model
 ├── 📐 21_Project_RRNS/                  # Rapid Rotation & Cubic Damping Navier-Stokes
 └── 📐 22_Project_Baryonic_Valve/        # Variable-Scale Propagator & BTFR Limit
+└── 📐 23_Project_DAMP/                  # Frozen-Protocol Test & Econometric Validation
 ```
 
 ---
@@ -47,7 +48,7 @@ pip install numpy scipy matplotlib pandas jupyter astropy tsne
 
 # 📚 Research Modules & Publications
 
-*Note sur la nomenclature : Les modules 1 à 5 forment les fondations théoriques du framework (Mars - Mai 2026), tandis que les modules 12 à 22 introduisent les extensions de régularisation hydrodynamique et les pipelines d'analyses de données avancées.*
+*Note sur la nomenclature : Les modules 1 à 5 forment les fondations théoriques du framework (Mars - Mai 2026), tandis que les modules 12 à 23 introduisent les extensions de régularisation hydrodynamique et les pipelines d'analyses de données avancées.*
 
 ---
 
