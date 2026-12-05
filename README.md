@@ -27,7 +27,7 @@ This repository gathers the complete computational frameworks, notebook simulati
 ├── 📐 21_Project_RRNS/                  # Rapid Rotation & Cubic Damping Navier-Stokes
 └── 📐 22_Project_Baryonic_Valve/        # Variable-Scale Propagator & BTFR Limit
 └── 📐 23_Project_DAMP/                  # Frozen-Protocol Test & Econometric Validation
-```
+└── 📐 24_Project_CCK_Optique/          # Polarization-State Model & Glass Storage
 
 ---
 
@@ -183,6 +183,15 @@ This section aggregates the multi-stage historical development of the core Torsi
     - 📦 `frozenkit_v0.1.zip` (Frozen-Protocol Utility Archive)
     - 📂 `frozenkit/` (Source code, tests & CITATION.cff)
 
+## 📐 24. CCK-Optique: An Exploratory Polarization-State Model and Feasibility Proposal for Glass Storage
+- **Digital Object Identifier :** [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.24851672.svg)](https://doi.org/10.5281/zenodo.24851672)
+- **Date :** 4 Novembre 2026
+- **Abstract :** An exploratory investigation into polarization- and phase-based multilevel symbol encodings for transparent optical storage media (such as fused silica), detailing coherency matrices derived from Stokes parameters and distinguishing exploratory numerical models from physical prototyping.
+- **Associated Repository Files :**
+  - 📄 `CCK_Optique_IBM_Concept_Note.pdf` (Feasibility proposal and mathematical formulation)
+  - 📄 `CCK_Optique_Exploratory_Model.ipynb` (Exploratory Python/NumPy simulation)
+  - 📦 `K-QDOS.zip` (Working concept archive)
+    
 ---
 
 ## 🛠️ Technical Overview
@@ -197,6 +206,7 @@ This section aggregates the multi-stage historical development of the core Torsi
 
 | Computational Module | Registered Digital Object Identifier (DOI) | Official Verification Link |
 | :--- | :--- | :--- |
+| **CCK-Optique Framework** | `10.5281/zenodo.24851672` | [🔗 View on Zenodo](https://doi.org/10.5281/zenodo.24851672) |
 | **DAMP Model Frozen-Protocol Test** | `10.5281/zenodo.24514770` | [🔗 View on Zenodo](https://doi.org/10.5281/zenodo.24514770) |
 | **Baryonic Valve Model** | `10.5281/zenodo.23935041` | [🔗 View on Zenodo](https://doi.org/10.5281/zenodo.23935041) |
 | **RRNS Fourier-Galerkin Framework** | `10.5281/zenodo.23907688` | [🔗 View on Zenodo](https://doi.org/10.5281/zenodo.23907688) |
