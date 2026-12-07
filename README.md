@@ -243,3 +243,23 @@ This section aggregates the multi-stage historical development of the core Torsi
   doi          = {10.5281/zenodo.19508893},
   url          = {[https://doi.org/10.5281/zenodo.19508893](https://doi.org/10.5281/zenodo.19508893)}
 }
+
+---
+
+## Preprints & Documentation
+
+* **SSRN Preprint:** Djebassi, Mounir, *A Frozen-Protocol Test of the DAMP Model of Delayed Cost-Shock Transmission to Firm Margins, with a Detectability Certificate*. Available at SSRN: [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753979](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753979) (Abstract ID: 7753979).
+* **Zenodo Replication Archive:** DOI [10.5281/zenodo.24517423](https://doi.org/10.5281/zenodo.24517423).
+* **Affiliation:** International Network of Algerian Scientists (INAS).
+
+```bibtex
+@article{djebassi2026damp,
+  author    = {Djebassi, Mounir},
+  title     = {A Frozen-Protocol Test of the DAMP Model of Delayed Cost-Shock Transmission to Firm Margins, with a Detectability Certificate},
+  journal   = {SSRN Electronic Journal},
+  year      = {2026},
+  number    = {7753979},
+  doi       = {10.2139/ssrn.7753979},
+  url       = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753979}
+}
+```
